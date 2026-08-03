@@ -79,8 +79,8 @@ No installation or build step required. Just a browser.
 
 ```bash
 # Clone the repository
-git clone https://github.com/Chethan13032005/portfolio.git
-cd portfolio
+git clone https://github.com/Chethan13032005/chethan-portfolio.git
+cd chethan-portfolio
 
 # Open directly in browser
 open index.html
