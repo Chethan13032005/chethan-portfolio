@@ -1,0 +1,9 @@
+{
+  "name": "chethan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Portfolio of Chethan A",
+  "scripts": {
+    "build": "node build-config.js"
+  }
+}
