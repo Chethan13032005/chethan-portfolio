@@ -367,6 +367,7 @@ function initContactForm() {
 
   // Initialize EmailJS once
   if (
+    typeof EMAILJS_CONFIG !== 'undefined' &&
     EMAILJS_CONFIG.publicKey &&
     EMAILJS_CONFIG.publicKey !== 'EMAILJS_PUBLIC_KEY'
   ) {
