@@ -492,12 +492,32 @@ function initKeyboard() {
 /* ============================================================
    14. INIT — Run everything on DOMContentLoaded
 ============================================================ */
+// Theme toggle functionality
+function initThemeToggle() {
+  const button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  // Load saved theme
+  const saved = localStorage.getItem('theme');
+  if (saved === 'dark') document.body.classList.add('dark');
+  // Update button label
+  const updateLabel = () => {
+    const isDark = document.body.classList.contains('dark');
+    button.textContent = isDark ? 'Light' : 'Dark';
+    button.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
+  };
+  updateLabel();
+  button.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    const isDark = document.body.classList.contains('dark');
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    updateLabel();
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-  initLoader();
   initNavigation();
   initScrollProgress();
   initTyping();
-  initParticles();
   initScrollReveal();
   initCounters();
   initModals();
