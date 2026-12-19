@@ -517,8 +517,6 @@ function initThemeToggle() {
 document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initScrollProgress();
-  initTyping();
-  initScrollReveal();
   initCounters();
   initModals();
   initContactForm();
